@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "MotraCAM")(type "KiCad")(uri "${KIPRJMOD}/../lib/MotraCAM.kicad_sym")(options "")(descr "MotraCAM-CARRIER custom symbols"))
+)

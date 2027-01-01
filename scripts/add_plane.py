@@ -1,0 +1,18 @@
+import pcbnew,os
+b=pcbnew.LoadBoard('/work/kicad/MotraCAM-CARRIER-V1.1.kicad_pcb')
+netname=os.environ['NET']; layername=os.environ['LAYER']; inset=float(os.environ.get('INSET','0.3'))
+gnd=b.FindNet(netname); lid=b.GetLayerID(layername)
+z=pcbnew.ZONE(b); z.SetNet(gnd); z.SetLayer(lid); z.SetIsRuleArea(False)
+z.SetZoneName(os.environ.get('ZNAME',netname+'_plane'))
+z.SetLocalClearance(pcbnew.FromMM(0.2)); z.SetMinThickness(pcbnew.FromMM(0.2))
+z.SetPadConnection(pcbnew.ZONE_CONNECTION_THERMAL)
+try: z.SetThermalReliefGap(pcbnew.FromMM(0.25)); z.SetThermalReliefSpokeWidth(pcbnew.FromMM(0.3))
+except Exception as e: print('thermal',e)
+pts=[(inset,inset),(80-inset,inset),(80-inset,80-inset),(inset,80-inset)]
+poly=pcbnew.SHAPE_POLY_SET(); poly.NewOutline()
+for x,y in pts: poly.Append(pcbnew.FromMM(x),pcbnew.FromMM(y))
+z.SetOutline(poly)
+b.Add(z)
+f=pcbnew.ZONE_FILLER(b); f.Fill(b.Zones())
+b.Save('/work/kicad/MotraCAM-CARRIER-V1.1.kicad_pcb')
+print('zone added',netname,layername,len(list(b.Zones())))

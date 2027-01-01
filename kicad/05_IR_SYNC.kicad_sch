@@ -1,0 +1,1569 @@
+(kicad_sch (version 20230121) (generator eeschema)
+  (uuid "b8457a1d-c3b9-5fc7-a065-68441c004d0e")
+  (paper "A1")
+  (title_block (title "MotraCAM-CARRIER V1.1 — 05_IR_SYNC") (rev "V1.1") (company "unvx.cn"))
+  (lib_symbols
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_0_1"
+			(polyline
+				(pts
+					(xy -1.27 1.27) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:Fuse"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "F"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse"
+			(at -1.905 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "fuse"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "*Fuse*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Fuse_0_1"
+			(rectangle
+				(start -0.762 -2.54)
+				(end 0.762 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Fuse_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:L"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "L"
+			(at -1.27 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L"
+			(at 1.905 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "inductor choke coil reactor magnetic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "L_0_1"
+			(arc
+				(start 0 2.54)
+				(mid 0.6323 1.905)
+				(end 0 1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 1.27)
+				(mid 0.6323 0.635)
+				(end 0 0)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 0)
+				(mid 0.6323 -0.635)
+				(end 0 -1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 -1.27)
+				(mid 0.6323 -1.905)
+				(end 0 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "L_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "MotraCAM:BAT54S"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BAT54S dual series Schottky" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "BAT54S_1_1"
+			(rectangle (start -6.35 3.81) (end 6.35 -3.81) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -8.89 1.27 0) (length 2.54) (name "A1" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -8.89 -1.27 0) (length 2.54) (name "K2" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 8.89 1.27 180) (length 2.54) (name "COM" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:CM0_132"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "CM0_132" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "MotraCAM:CM0_132_LCC_39x33mm_P1.0mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://pip-assets.raspberrypi.com/categories/1286-raspberry-pi-compute-module-zero/documents/RP-009251-DS-3-cm0-datasheet.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "CM0_132_1_1"
+			(rectangle (start -12.70 69.85) (end 12.70 -69.85) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -15.24 67.31 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 64.77 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 62.23 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "7" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 59.69 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "10" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 57.15 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "13" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 54.61 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "16" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 52.07 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "21" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 49.53 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "24" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 46.99 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "27" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 44.45 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "30" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 41.91 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "33" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 39.37 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "34" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 36.83 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "37" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 34.29 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "40" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 31.75 0) (length 2.54) (name "CM0_3.3V" (effects (font (size 1.0 1.0)))) (number "41" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 29.21 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "45" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 26.67 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "48" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 24.13 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "51" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 21.59 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "54" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 19.05 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "57" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 16.51 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "60" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 13.97 0) (length 2.54) (name "RUN_PG" (effects (font (size 1.0 1.0)))) (number "61" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 11.43 0) (length 2.54) (name "GLOBAL_EN" (effects (font (size 1.0 1.0)))) (number "62" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 8.89 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "63" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 6.35 0) (length 2.54) (name "CM0_1.8V" (effects (font (size 1.0 1.0)))) (number "64" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 3.81 0) (length 2.54) (name "CM0_1.8V" (effects (font (size 1.0 1.0)))) (number "65" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 1.27 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "66" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -1.27 0) (length 2.54) (name "5V" (effects (font (size 1.0 1.0)))) (number "67" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -3.81 0) (length 2.54) (name "5V" (effects (font (size 1.0 1.0)))) (number "68" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -6.35 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "69" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -8.89 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "72" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -11.43 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "75" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -13.97 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "78" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -16.51 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "81" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -19.05 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "84" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -21.59 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "87" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -24.13 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "90" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -26.67 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "93" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -29.21 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "96" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -31.75 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "99" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -34.29 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "100" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -36.83 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "103" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -39.37 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "106" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -41.91 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "109" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -44.45 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "112" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -46.99 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "115" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -49.53 0) (length 2.54) (name "CM0_3.3V" (effects (font (size 1.0 1.0)))) (number "119" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -52.07 0) (length 2.54) (name "GPIO_VREF" (effects (font (size 1.0 1.0)))) (number "120" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -54.61 0) (length 2.54) (name "nRPI_BOOT" (effects (font (size 1.0 1.0)))) (number "121" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -57.15 0) (length 2.54) (name "SD_VREF" (effects (font (size 1.0 1.0)))) (number "122" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -59.69 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "123" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -62.23 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "126" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -64.77 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "129" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -67.31 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "132" (effects (font (size 1.0 1.0)))))
+		)
+		(symbol "CM0_132_2_1"
+			(rectangle (start -12.70 36.83) (end 12.70 -36.83) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -15.24 34.29 0) (length 2.54) (name "DSI_D3_P" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 31.75 0) (length 2.54) (name "DSI_D3_N" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 29.21 0) (length 2.54) (name "DSI_D2_P" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 26.67 0) (length 2.54) (name "DSI_D2_N" (effects (font (size 1.0 1.0)))) (number "6" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 24.13 0) (length 2.54) (name "DSI_CK_P" (effects (font (size 1.0 1.0)))) (number "8" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 21.59 0) (length 2.54) (name "DSI_CLK_N" (effects (font (size 1.0 1.0)))) (number "9" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 19.05 0) (length 2.54) (name "DSI_D1_P" (effects (font (size 1.0 1.0)))) (number "11" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 16.51 0) (length 2.54) (name "DSI_D1_N" (effects (font (size 1.0 1.0)))) (number "12" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 13.97 0) (length 2.54) (name "DSI_D0_P" (effects (font (size 1.0 1.0)))) (number "14" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 11.43 0) (length 2.54) (name "DSI_D0_N" (effects (font (size 1.0 1.0)))) (number "15" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 8.89 0) (length 2.54) (name "HDMI_HPD" (effects (font (size 1.0 1.0)))) (number "17" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 6.35 0) (length 2.54) (name "HDMI_SDA" (effects (font (size 1.0 1.0)))) (number "18" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 3.81 0) (length 2.54) (name "HDMI_SCL" (effects (font (size 1.0 1.0)))) (number "19" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 1.27 0) (length 2.54) (name "HDMI_CEC" (effects (font (size 1.0 1.0)))) (number "20" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -1.27 0) (length 2.54) (name "HDMI_CK_N" (effects (font (size 1.0 1.0)))) (number "22" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -3.81 0) (length 2.54) (name "HDMI_CK_P" (effects (font (size 1.0 1.0)))) (number "23" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -6.35 0) (length 2.54) (name "HDMI_D0_N" (effects (font (size 1.0 1.0)))) (number "25" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -8.89 0) (length 2.54) (name "HDMI_D0_P" (effects (font (size 1.0 1.0)))) (number "26" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -11.43 0) (length 2.54) (name "HDMI_D1_N" (effects (font (size 1.0 1.0)))) (number "28" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -13.97 0) (length 2.54) (name "HDMI_D1_P" (effects (font (size 1.0 1.0)))) (number "29" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -16.51 0) (length 2.54) (name "HDMI_D2_N" (effects (font (size 1.0 1.0)))) (number "31" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -19.05 0) (length 2.54) (name "HDMI_D2_P" (effects (font (size 1.0 1.0)))) (number "32" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -21.59 0) (length 2.54) (name "USB_N" (effects (font (size 1.0 1.0)))) (number "35" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -24.13 0) (length 2.54) (name "USB_P" (effects (font (size 1.0 1.0)))) (number "36" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -26.67 0) (length 2.54) (name "USB_OTG" (effects (font (size 1.0 1.0)))) (number "38" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -29.21 0) (length 2.54) (name "CVBS" (effects (font (size 1.0 1.0)))) (number "39" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -31.75 0) (length 2.54) (name "NC" (effects (font (size 1.0 1.0)))) (number "70" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -34.29 0) (length 2.54) (name "NC" (effects (font (size 1.0 1.0)))) (number "71" (effects (font (size 1.0 1.0)))))
+		)
+		(symbol "CM0_132_3_1"
+			(rectangle (start -12.70 17.78) (end 12.70 -17.78) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -15.24 15.24 0) (length 2.54) (name "SDA0" (effects (font (size 1.0 1.0)))) (number "42" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 12.70 0) (length 2.54) (name "SCL0" (effects (font (size 1.0 1.0)))) (number "43" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 10.16 0) (length 2.54) (name "CAM_GPIO" (effects (font (size 1.0 1.0)))) (number "44" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 7.62 0) (length 2.54) (name "CSI_D3_P" (effects (font (size 1.0 1.0)))) (number "46" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 5.08 0) (length 2.54) (name "CSI_D3_N" (effects (font (size 1.0 1.0)))) (number "47" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 2.54 0) (length 2.54) (name "CSI_D2_P" (effects (font (size 1.0 1.0)))) (number "49" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 0.00 0) (length 2.54) (name "CSI_D2_N" (effects (font (size 1.0 1.0)))) (number "50" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -2.54 0) (length 2.54) (name "CSI_CK_P" (effects (font (size 1.0 1.0)))) (number "52" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -5.08 0) (length 2.54) (name "CSI_CK_N" (effects (font (size 1.0 1.0)))) (number "53" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -7.62 0) (length 2.54) (name "CSI_D1_P" (effects (font (size 1.0 1.0)))) (number "55" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -10.16 0) (length 2.54) (name "CSI_D1_N" (effects (font (size 1.0 1.0)))) (number "56" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -12.70 0) (length 2.54) (name "CSI_D0_P" (effects (font (size 1.0 1.0)))) (number "58" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -15.24 0) (length 2.54) (name "CSI_D0_N" (effects (font (size 1.0 1.0)))) (number "59" (effects (font (size 1.0 1.0)))))
+		)
+		(symbol "CM0_132_4_1"
+			(rectangle (start -12.70 48.26) (end 12.70 -48.26) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -15.24 45.72 0) (length 2.54) (name "GPIO21" (effects (font (size 1.0 1.0)))) (number "73" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 43.18 0) (length 2.54) (name "GPIO20" (effects (font (size 1.0 1.0)))) (number "74" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 40.64 0) (length 2.54) (name "GPIO26" (effects (font (size 1.0 1.0)))) (number "76" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 38.10 0) (length 2.54) (name "GPIO16" (effects (font (size 1.0 1.0)))) (number "77" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 35.56 0) (length 2.54) (name "GPIO19" (effects (font (size 1.0 1.0)))) (number "79" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 33.02 0) (length 2.54) (name "GPIO13" (effects (font (size 1.0 1.0)))) (number "80" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 30.48 0) (length 2.54) (name "GPIO12" (effects (font (size 1.0 1.0)))) (number "82" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 27.94 0) (length 2.54) (name "GPIO6" (effects (font (size 1.0 1.0)))) (number "83" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 25.40 0) (length 2.54) (name "GPIO5" (effects (font (size 1.0 1.0)))) (number "85" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 22.86 0) (length 2.54) (name "ID_SC" (effects (font (size 1.0 1.0)))) (number "86" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 20.32 0) (length 2.54) (name "ID_SD" (effects (font (size 1.0 1.0)))) (number "88" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 17.78 0) (length 2.54) (name "GPIO7" (effects (font (size 1.0 1.0)))) (number "89" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 15.24 0) (length 2.54) (name "GPIO8" (effects (font (size 1.0 1.0)))) (number "91" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 12.70 0) (length 2.54) (name "GPIO11" (effects (font (size 1.0 1.0)))) (number "92" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 10.16 0) (length 2.54) (name "GPIO25" (effects (font (size 1.0 1.0)))) (number "94" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 7.62 0) (length 2.54) (name "GPIO9" (effects (font (size 1.0 1.0)))) (number "95" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 5.08 0) (length 2.54) (name "GPIO10" (effects (font (size 1.0 1.0)))) (number "97" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 2.54 0) (length 2.54) (name "GPIO24" (effects (font (size 1.0 1.0)))) (number "98" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 0.00 0) (length 2.54) (name "GPIO23" (effects (font (size 1.0 1.0)))) (number "101" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -2.54 0) (length 2.54) (name "GPIO22" (effects (font (size 1.0 1.0)))) (number "102" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -5.08 0) (length 2.54) (name "GPIO27" (effects (font (size 1.0 1.0)))) (number "104" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -7.62 0) (length 2.54) (name "GPIO18" (effects (font (size 1.0 1.0)))) (number "105" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -10.16 0) (length 2.54) (name "GPIO17" (effects (font (size 1.0 1.0)))) (number "107" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -12.70 0) (length 2.54) (name "GPIO15" (effects (font (size 1.0 1.0)))) (number "108" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -15.24 0) (length 2.54) (name "GPIO14" (effects (font (size 1.0 1.0)))) (number "110" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -17.78 0) (length 2.54) (name "GPIO4" (effects (font (size 1.0 1.0)))) (number "111" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -20.32 0) (length 2.54) (name "GPIO3" (effects (font (size 1.0 1.0)))) (number "113" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -22.86 0) (length 2.54) (name "GPIO2" (effects (font (size 1.0 1.0)))) (number "114" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -25.40 0) (length 2.54) (name "WiFi_ON" (effects (font (size 1.0 1.0)))) (number "116" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -27.94 0) (length 2.54) (name "BT_ON" (effects (font (size 1.0 1.0)))) (number "117" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -30.48 0) (length 2.54) (name "LED_nACT" (effects (font (size 1.0 1.0)))) (number "118" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -33.02 0) (length 2.54) (name "SD_DAT1" (effects (font (size 1.0 1.0)))) (number "124" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -35.56 0) (length 2.54) (name "SD_DAT0" (effects (font (size 1.0 1.0)))) (number "125" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -38.10 0) (length 2.54) (name "SD_CLK" (effects (font (size 1.0 1.0)))) (number "127" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -40.64 0) (length 2.54) (name "SD_CMD" (effects (font (size 1.0 1.0)))) (number "128" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -43.18 0) (length 2.54) (name "SD_DAT3" (effects (font (size 1.0 1.0)))) (number "130" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -45.72 0) (length 2.54) (name "SD_DAT2" (effects (font (size 1.0 1.0)))) (number "131" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:IR_HEADER4"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "IR_HEADER4" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "MotraCAM:PinHeader_1x04_P2.54mm_Vertical" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "IR-RING interface" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "IR_HEADER4_1_1"
+			(rectangle (start -15.24 6.35) (end 15.24 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -17.78 3.81 0) (length 2.54) (name "20V_IR" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 1.27 0) (length 2.54) (name "IGND" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin output line (at -17.78 -1.27 0) (length 2.54) (name "IR_STROBE" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin input line (at -17.78 -3.81 0) (length 2.54) (name "EN_DBG" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:ISO1540DR"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ISO1540DR bidirectional I2C isolator" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "ISO1540DR_1_1"
+			(rectangle (start -10.16 6.35) (end 10.16 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -12.70 3.81 0) (length 2.54) (name "VDD1" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at -12.70 1.27 0) (length 2.54) (name "SDA1" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at -12.70 -1.27 0) (length 2.54) (name "SCL1" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 -3.81 0) (length 2.54) (name "GND1" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 3.81 180) (length 2.54) (name "VDD2" (effects (font (size 1.0 1.0)))) (number "8" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 12.70 1.27 180) (length 2.54) (name "SDA2" (effects (font (size 1.0 1.0)))) (number "7" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 12.70 -1.27 180) (length 2.54) (name "SCL2" (effects (font (size 1.0 1.0)))) (number "6" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 -3.81 180) (length 2.54) (name "GND2" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:LT3012B"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LT3012B" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_SO:TSSOP-16-1EP_4.4x5mm_P0.65mm_EP3x3mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LT3012B_1_1"
+			(rectangle (start -10.16 12.70) (end 10.16 -12.70) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -12.70 10.16 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 7.62 0) (length 2.54) (name "NC" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 5.08 0) (length 2.54) (name "OUT" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 2.54 0) (length 2.54) (name "OUT" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 0.00 0) (length 2.54) (name "ADJ" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 -2.54 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "6" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 -5.08 0) (length 2.54) (name "NC" (effects (font (size 1.0 1.0)))) (number "7" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 -7.62 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "8" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 -10.16 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "9" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 10.16 180) (length 2.54) (name "NC" (effects (font (size 1.0 1.0)))) (number "10" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 7.62 180) (length 2.54) (name "SHDN" (effects (font (size 1.0 1.0)))) (number "11" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 5.08 180) (length 2.54) (name "NC" (effects (font (size 1.0 1.0)))) (number "12" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 2.54 180) (length 2.54) (name "IN" (effects (font (size 1.0 1.0)))) (number "13" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 0.00 180) (length 2.54) (name "IN" (effects (font (size 1.0 1.0)))) (number "14" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 -2.54 180) (length 2.54) (name "NC" (effects (font (size 1.0 1.0)))) (number "15" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 -5.08 180) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "16" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 -7.62 180) (length 2.54) (name "EP" (effects (font (size 1.0 1.0)))) (number "17" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:LT9281_CTRL5"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LT9281_CTRL5" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "MotraCAM:LT9281_CTRL5_PENDING" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "LT-9281-V2.0 top control header" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LT9281_CTRL5_1_1"
+			(rectangle (start -15.24 7.62) (end 15.24 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -17.78 5.08 0) (length 2.54) (name "3V3" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin input line (at -17.78 2.54 0) (length 2.54) (name "SHUTTER" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin output line (at -17.78 0.00 0) (length 2.54) (name "STROBE" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin input line (at -17.78 -2.54 0) (length 2.54) (name "FSIN" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -5.08 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:LT9281_FPC15"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "LT9281_FPC15" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "MotraCAM:LT9281_FPC15_PENDING" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "LT-9281-V2.0 pin drawing" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "LT9281_FPC15_1_1"
+			(rectangle (start -15.24 20.32) (end 15.24 -20.32) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -17.78 17.78 0) (length 2.54) (name "3V3" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at -17.78 15.24 0) (length 2.54) (name "SDA" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at -17.78 12.70 0) (length 2.54) (name "SCL" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin no_connect line (at -17.78 10.16 0) (length 2.54) (name "NC" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+							(pin no_connect line (at -17.78 7.62 0) (length 2.54) (name "NC" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 5.08 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "6" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 2.54 0) (length 2.54) (name "MCP" (effects (font (size 1.0 1.0)))) (number "7" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 0.00 0) (length 2.54) (name "MCN" (effects (font (size 1.0 1.0)))) (number "8" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -2.54 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "9" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -5.08 0) (length 2.54) (name "MDP2" (effects (font (size 1.0 1.0)))) (number "10" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -7.62 0) (length 2.54) (name "MDN2" (effects (font (size 1.0 1.0)))) (number "11" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -10.16 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "12" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -12.70 0) (length 2.54) (name "MDP1" (effects (font (size 1.0 1.0)))) (number "13" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -15.24 0) (length 2.54) (name "MDN1" (effects (font (size 1.0 1.0)))) (number "14" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -17.78 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "15" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:RJ45_CAM"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "RJ45_CAM" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "MotraCAM:RJ45_Amphenol_RJHSE5380" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "Hub place21 RJ45 interface" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "RJ45_CAM_1_1"
+			(rectangle (start -15.24 12.70) (end 15.24 -12.70) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -17.78 10.16 0) (length 2.54) (name "1" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 7.62 0) (length 2.54) (name "2" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 5.08 0) (length 2.54) (name "3" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 2.54 0) (length 2.54) (name "4" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 0.00 0) (length 2.54) (name "5" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -2.54 0) (length 2.54) (name "6" (effects (font (size 1.0 1.0)))) (number "6" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -5.08 0) (length 2.54) (name "7" (effects (font (size 1.0 1.0)))) (number "7" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -7.62 0) (length 2.54) (name "8" (effects (font (size 1.0 1.0)))) (number "8" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -17.78 -10.16 0) (length 2.54) (name "SH" (effects (font (size 1.0 1.0)))) (number "S1" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:SN74LVC1G125DBVR"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "SN74LVC1G125DBVR 3-state buffer" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "SN74LVC1G125DBVR_1_1"
+			(rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin input line (at -10.16 2.54 0) (length 2.54) (name "OE#" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin input line (at -10.16 0.00 0) (length 2.54) (name "A" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -10.16 -2.54 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 10.16 2.54 180) (length 2.54) (name "VCC" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+							(pin output line (at 10.16 0.00 180) (length 2.54) (name "Y" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:SN74LVC1G3157DBVR"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "SN74LVC1G3157DBVR 2:1 analog mux" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "SN74LVC1G3157DBVR_1_1"
+			(rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin input line (at -10.16 2.54 0) (length 2.54) (name "SEL" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at -10.16 0.00 0) (length 2.54) (name "B1" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -10.16 -2.54 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 10.16 2.54 180) (length 2.54) (name "VCC" (effects (font (size 1.0 1.0)))) (number "6" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 10.16 0.00 180) (length 2.54) (name "COM" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 10.16 -2.54 180) (length 2.54) (name "B2" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:STM32G030F6P6"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "STM32G030F6P6 (TSSOP-20)" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "STM32G030F6P6_1_1"
+			(rectangle (start -12.70 13.97) (end 12.70 -13.97) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin bidirectional line (at -15.24 11.43 0) (length 2.54) (name "PB8/PB7" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at -15.24 8.89 0) (length 2.54) (name "PB9/PC14" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at -15.24 6.35 0) (length 2.54) (name "PC15" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 3.81 0) (length 2.54) (name "VDD" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 1.27 0) (length 2.54) (name "VSS" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+							(pin input line (at -15.24 -1.27 0) (length 2.54) (name "NRST" (effects (font (size 1.0 1.0)))) (number "6" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at -15.24 -3.81 0) (length 2.54) (name "PA0" (effects (font (size 1.0 1.0)))) (number "7" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at -15.24 -6.35 0) (length 2.54) (name "PA1" (effects (font (size 1.0 1.0)))) (number "8" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at -15.24 -8.89 0) (length 2.54) (name "PA2" (effects (font (size 1.0 1.0)))) (number "9" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at -15.24 -11.43 0) (length 2.54) (name "PA3" (effects (font (size 1.0 1.0)))) (number "10" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 15.24 11.43 180) (length 2.54) (name "PB6/PB5/PB4/PB3" (effects (font (size 1.0 1.0)))) (number "20" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 15.24 8.89 180) (length 2.54) (name "PA15/PA14-BOOT0" (effects (font (size 1.0 1.0)))) (number "19" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 15.24 6.35 180) (length 2.54) (name "PA13/SWDIO" (effects (font (size 1.0 1.0)))) (number "18" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 15.24 3.81 180) (length 2.54) (name "PA12/PA10" (effects (font (size 1.0 1.0)))) (number "17" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 15.24 1.27 180) (length 2.54) (name "PA11/PA9" (effects (font (size 1.0 1.0)))) (number "16" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 15.24 -1.27 180) (length 2.54) (name "PA8/PB2/PB1/PB0" (effects (font (size 1.0 1.0)))) (number "15" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 15.24 -3.81 180) (length 2.54) (name "PA7" (effects (font (size 1.0 1.0)))) (number "14" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 15.24 -6.35 180) (length 2.54) (name "PA6" (effects (font (size 1.0 1.0)))) (number "13" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 15.24 -8.89 180) (length 2.54) (name "PA5" (effects (font (size 1.0 1.0)))) (number "12" (effects (font (size 1.0 1.0)))))
+							(pin bidirectional line (at 15.24 -11.43 180) (length 2.54) (name "PA4" (effects (font (size 1.0 1.0)))) (number "11" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:THVD1452D"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "THVD1452D full-duplex RS-422 (SOIC-14)" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "THVD1452D_1_1"
+			(rectangle (start -12.70 10.16) (end 12.70 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin no_connect line (at -15.24 7.62 0) (length 2.54) (name "NC1" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin output line (at -15.24 5.08 0) (length 2.54) (name "R" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin input line (at -15.24 2.54 0) (length 2.54) (name "RE#" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin input line (at -15.24 0.00 0) (length 2.54) (name "DE" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+							(pin input line (at -15.24 -2.54 0) (length 2.54) (name "D" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -5.08 0) (length 2.54) (name "GND1" (effects (font (size 1.0 1.0)))) (number "6" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -7.62 0) (length 2.54) (name "GND2" (effects (font (size 1.0 1.0)))) (number "7" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 7.62 180) (length 2.54) (name "VCC2" (effects (font (size 1.0 1.0)))) (number "14" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 5.08 180) (length 2.54) (name "VCC1" (effects (font (size 1.0 1.0)))) (number "13" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 2.54 180) (length 2.54) (name "A" (effects (font (size 1.0 1.0)))) (number "12" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 0.00 180) (length 2.54) (name "B" (effects (font (size 1.0 1.0)))) (number "11" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 -2.54 180) (length 2.54) (name "Z" (effects (font (size 1.0 1.0)))) (number "10" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 -5.08 180) (length 2.54) (name "Y" (effects (font (size 1.0 1.0)))) (number "9" (effects (font (size 1.0 1.0)))))
+							(pin no_connect line (at 15.24 -7.62 180) (length 2.54) (name "NC8" (effects (font (size 1.0 1.0)))) (number "8" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:TP"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "TP" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TP" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TP_1_1"
+			(circle (center 0 0) (radius 1.016) (stroke (width 0.254) (type default)) (fill (type none)))
+							(pin passive line (at -2.54 0.00 0) (length 2.54) (name "1" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:TPS259474"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TPS259474LRPWR" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_DFN_QFN:Texas_RPU0010A_VQFN-HR-10_2x2mm_P0.5mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TPS259474_1_1"
+			(rectangle (start -10.16 7.62) (end 10.16 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -12.70 5.08 0) (length 2.54) (name "EN/UVLO" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 2.54 0) (length 2.54) (name "OVLO" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 0.00 0) (length 2.54) (name "PG" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 -2.54 0) (length 2.54) (name "PGTH" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 -5.08 0) (length 2.54) (name "IN" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 5.08 180) (length 2.54) (name "OUT" (effects (font (size 1.0 1.0)))) (number "6" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 2.54 180) (length 2.54) (name "DVDT" (effects (font (size 1.0 1.0)))) (number "7" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 0.00 180) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "8" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 -2.54 180) (length 2.54) (name "ILM" (effects (font (size 1.0 1.0)))) (number "9" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 -5.08 180) (length 2.54) (name "ITIMER" (effects (font (size 1.0 1.0)))) (number "10" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:TPS54360"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TPS54360DDAR" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TPS54360_1_1"
+			(rectangle (start -10.16 7.62) (end 10.16 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -12.70 5.08 0) (length 2.54) (name "BOOT" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 2.54 0) (length 2.54) (name "VIN" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 0.00 0) (length 2.54) (name "EN" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 -2.54 0) (length 2.54) (name "RT/CLK" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 -5.08 0) (length 2.54) (name "FB" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 5.08 180) (length 2.54) (name "COMP" (effects (font (size 1.0 1.0)))) (number "6" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 2.54 180) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "7" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 0.00 180) (length 2.54) (name "SW" (effects (font (size 1.0 1.0)))) (number "8" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 -2.54 180) (length 2.54) (name "EP" (effects (font (size 1.0 1.0)))) (number "9" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:TPS7A2033"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TPS7A2033PDBVR" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "TPS7A2033_1_1"
+			(rectangle (start -10.16 5.08) (end 10.16 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -12.70 2.54 0) (length 2.54) (name "IN" (effects (font (size 1.0 1.0)))) (number "1" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 0.00 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "2" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -12.70 -2.54 0) (length 2.54) (name "EN" (effects (font (size 1.0 1.0)))) (number "3" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 2.54 180) (length 2.54) (name "NC" (effects (font (size 1.0 1.0)))) (number "4" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 12.70 0.00 180) (length 2.54) (name "OUT" (effects (font (size 1.0 1.0)))) (number "5" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "MotraCAM:USB_C_16P"
+		(pin_names (offset 0.762))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J" (at 0 0 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "USB-C 16P (data only)" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "MotraCAM:USB_C_Receptacle_HRO_TYPE-C-31-M-12" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "USB_C_16P_1_1"
+			(rectangle (start -12.70 12.70) (end 12.70 -12.70) (stroke (width 0.254) (type default)) (fill (type background)))
+							(pin passive line (at -15.24 10.16 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "A1" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 7.62 0) (length 2.54) (name "VBUS" (effects (font (size 1.0 1.0)))) (number "A4" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 5.08 0) (length 2.54) (name "CC1" (effects (font (size 1.0 1.0)))) (number "A5" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 2.54 0) (length 2.54) (name "USB_DP" (effects (font (size 1.0 1.0)))) (number "A6" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 0.00 0) (length 2.54) (name "USB_DN" (effects (font (size 1.0 1.0)))) (number "A7" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -2.54 0) (length 2.54) (name "SBU1" (effects (font (size 1.0 1.0)))) (number "A8" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -5.08 0) (length 2.54) (name "VBUS" (effects (font (size 1.0 1.0)))) (number "A9" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at -15.24 -7.62 0) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "A12" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 10.16 180) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "B1" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 7.62 180) (length 2.54) (name "VBUS" (effects (font (size 1.0 1.0)))) (number "B4" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 5.08 180) (length 2.54) (name "CC2" (effects (font (size 1.0 1.0)))) (number "B5" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 2.54 180) (length 2.54) (name "USB_DP" (effects (font (size 1.0 1.0)))) (number "B6" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 0.00 180) (length 2.54) (name "USB_DN" (effects (font (size 1.0 1.0)))) (number "B7" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 -2.54 180) (length 2.54) (name "SBU2" (effects (font (size 1.0 1.0)))) (number "B8" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 -5.08 180) (length 2.54) (name "VBUS" (effects (font (size 1.0 1.0)))) (number "B9" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 -7.62 180) (length 2.54) (name "GND" (effects (font (size 1.0 1.0)))) (number "B12" (effects (font (size 1.0 1.0)))))
+							(pin passive line (at 15.24 -10.16 180) (length 2.54) (name "SHIELD" (effects (font (size 1.0 1.0)))) (number "S1" (effects (font (size 1.0 1.0)))))
+		)
+	)
+(symbol "power:PWR_FLAG"
+		(power)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "PWR_FLAG_1_1"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+  )
+	(text "05_IR_SYNC — J4 IR-RING 4-pin: 1=20V_IR (from F2), 2=IGND, 3=IR_STROBE (3.3V, <=0.5ms monostable on IR board), 4=EN_DBG" (at 30.00 28.00 0) (effects (font (size 2.0 2.0)) (justify left bottom)) (uuid "8d229e6f-0d93-5534-8309-72e0c930cc29"))
+	(text "IR-STROBE source select: R39 0R from STROBE_MCU (default) OR R40 0R/DNP from STROBE_SENSOR; only one fitted. R38 100R series to J4.3. 20V_IR has no bulk capacitor on CAM-CARRIER." (at 30.00 38.00 0) (effects (font (size 1.4 1.4)) (justify left bottom)) (uuid "71782618-8358-5413-8db0-c3f1218ca2c2"))
+	(symbol
+		(lib_id "MotraCAM:IR_HEADER4") (at 180.34 149.86 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "5ee55587-cb5c-5c1d-b8bf-7a01d60a3303")
+		(property "Reference" "J4" (at 180.34 146.86 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "IR-RING 4-PIN" (at 180.34 152.86 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "MotraCAM:PinHeader_1x04_P2.54mm_Vertical" (at 180.34 149.86 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 180.34 149.86 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "57685f4e-59e0-5f76-ab90-f2a65cdc213a"))
+		(pin "2" (uuid "bbd6d3bc-5892-52d5-abcd-f81faaa01986"))
+		(pin "3" (uuid "316be99f-43da-5d39-a631-2f817be18f13"))
+		(pin "4" (uuid "2d01da17-a881-5e23-bb82-698e0ab15d65"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "J4") (unit 1))))
+	)
+	(global_label "20V_IR" (shape passive) (at 160.02 146.05 0) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "ba709637-4332-5118-8a65-28a9d3ce0d1a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 160.02 146.05 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 162.56 146.05) (xy 160.02 146.05)) (stroke (width 0) (type default)) (uuid "e89a2d6a-cffa-503b-a273-48fc6046f07e"))
+	(global_label "IGND" (shape passive) (at 160.02 148.59 0) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "58555687-728d-5704-be9d-ac33928bcdf9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 160.02 148.59 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 162.56 148.59) (xy 160.02 148.59)) (stroke (width 0) (type default)) (uuid "2b350e7d-9d4f-5b8b-8cee-05321b1400b9"))
+	(global_label "IR_STROBE" (shape passive) (at 160.02 151.13 0) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "c684daec-34a4-56cc-a90e-913e90cdb183")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 160.02 151.13 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 162.56 151.13) (xy 160.02 151.13)) (stroke (width 0) (type default)) (uuid "c55caa30-3cca-5e44-a8ac-f2ab7b0a7d62"))
+	(global_label "EN_DBG" (shape passive) (at 160.02 153.67 0) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "e26eff26-cac0-5e36-bb78-135bf782e06f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 160.02 153.67 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 162.56 153.67) (xy 160.02 153.67)) (stroke (width 0) (type default)) (uuid "1a383448-0d4b-59d9-b3b1-bf99e4b54df5"))
+	(symbol
+		(lib_id "Device:R") (at 320.04 100.33 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "e45dd836-bf8e-5041-84da-c665e3951e88")
+		(property "Reference" "R13" (at 320.04 97.33 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "0R IGND-GND star" (at 320.04 103.33 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 320.04 100.33 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 320.04 100.33 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "dcce10b3-547e-5271-a544-c16151f5d7ab"))
+		(pin "2" (uuid "d8413499-0304-5b11-bf79-3919c8ed9a78"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "R13") (unit 1))))
+	)
+	(global_label "IGND" (shape passive) (at 320.04 93.98 90) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "935c767d-2281-5b7f-a6a5-4a300697b605")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 320.04 93.98 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 320.04 96.52) (xy 320.04 93.98)) (stroke (width 0) (type default)) (uuid "de55c1b8-772d-5612-85be-5ac0cffb3d38"))
+	(global_label "GND" (shape passive) (at 320.04 106.68 270) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "c4944dd4-6b17-59d8-953a-a275d4092608")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 320.04 106.68 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 320.04 104.14) (xy 320.04 106.68)) (stroke (width 0) (type default)) (uuid "63be1a3c-7bc8-558b-bda0-4636ff5b31f3"))
+	(symbol
+		(lib_id "Device:D") (at 330.20 180.34 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "48221fcb-5ca5-526d-9843-4026e135a204")
+		(property "Reference" "D5" (at 330.20 177.34 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "SMBJ24A 20V_IR TVS" (at 330.20 183.34 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "Diode_SMD:D_SMB" (at 330.20 180.34 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 330.20 180.34 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "b9083c4a-943d-57cb-9f9c-9bb31b956d6f"))
+		(pin "2" (uuid "bb83cb23-7d46-582c-9647-f6c7bb4c7de6"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "D5") (unit 1))))
+	)
+	(global_label "20V_IR" (shape passive) (at 323.85 180.34 0) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "f220940a-be8d-5d40-b746-906a3eb31b5b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 323.85 180.34 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 326.39 180.34) (xy 323.85 180.34)) (stroke (width 0) (type default)) (uuid "cadb18d1-02e6-5c3d-9555-2ad80edc02d7"))
+	(global_label "IGND" (shape passive) (at 336.55 180.34 0) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify left)) (uuid "fb624514-af09-5e0d-b75b-9e0d2c07e8cf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 336.55 180.34 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+	)
+	(wire (pts (xy 334.01 180.34) (xy 336.55 180.34)) (stroke (width 0) (type default)) (uuid "68fa63ca-d079-5dae-956f-eb54d51645fb"))
+	(symbol
+		(lib_id "Device:R") (at 430.53 110.49 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "7681d0ed-c864-594c-bd89-4c9f242f7883")
+		(property "Reference" "R39" (at 430.53 107.49 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "0R STROBE_MCU -> SEL (default)" (at 430.53 113.49 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 430.53 110.49 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 430.53 110.49 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "34657f59-7c2a-5a83-aae5-d8181da9902f"))
+		(pin "2" (uuid "ce685d78-ee16-5b28-9ae4-49ab409d49e8"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "R39") (unit 1))))
+	)
+	(global_label "STROBE_MCU" (shape passive) (at 430.53 104.14 90) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "f01e795c-6452-5862-8400-698db66dada2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 430.53 104.14 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 430.53 106.68) (xy 430.53 104.14)) (stroke (width 0) (type default)) (uuid "5d5510f0-b19e-590f-947c-a08fa8110075"))
+	(global_label "IR_STROBE_SEL" (shape passive) (at 430.53 116.84 270) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "7e7e9548-b12b-55b7-b1c1-712c37ff5853")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 430.53 116.84 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 430.53 114.30) (xy 430.53 116.84)) (stroke (width 0) (type default)) (uuid "a001297e-e105-516c-ab54-f50818c23c10"))
+	(symbol
+		(lib_id "Device:R") (at 430.53 180.34 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "9f6fb421-5ffb-5762-a3bf-1259963344bb")
+		(property "Reference" "R40" (at 430.53 177.34 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "0R STROBE_SENSOR -> SEL (DNP)" (at 430.53 183.34 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 430.53 180.34 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 430.53 180.34 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "7739f194-5c87-5335-a1ea-0588b7c90d97"))
+		(pin "2" (uuid "54e9e4cd-69e8-5387-8bf7-b638966439fb"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "R40") (unit 1))))
+	)
+	(global_label "STROBE_SENSOR" (shape passive) (at 430.53 173.99 90) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "42c6147e-7a56-5078-b73e-5f2ebca3dc7d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 430.53 173.99 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 430.53 176.53) (xy 430.53 173.99)) (stroke (width 0) (type default)) (uuid "f7d9aed8-ad3b-5e7f-9002-d41e75eba2d8"))
+	(global_label "IR_STROBE_SEL" (shape passive) (at 430.53 186.69 270) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "5f6fc531-e041-5232-86ff-f485434202d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 430.53 186.69 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 430.53 184.15) (xy 430.53 186.69)) (stroke (width 0) (type default)) (uuid "298b10f2-5d98-53db-9e9a-e1a65cdc05bd"))
+	(symbol
+		(lib_id "Device:R") (at 539.75 149.86 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "78992294-d850-5aa9-b341-d19e22801a40")
+		(property "Reference" "R38" (at 539.75 146.86 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "100R IR_STROBE series" (at 539.75 152.86 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 539.75 149.86 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 539.75 149.86 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "54fe1674-aca7-5804-82b1-7c76ed4798d5"))
+		(pin "2" (uuid "1fbb7b2d-6b21-5cc5-9a51-76588c251857"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "R38") (unit 1))))
+	)
+	(global_label "IR_STROBE_SEL" (shape passive) (at 539.75 143.51 90) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "aacf41e2-ca5d-5ffc-9e07-1f6554eed39d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 539.75 143.51 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 539.75 146.05) (xy 539.75 143.51)) (stroke (width 0) (type default)) (uuid "34603341-bfaf-5724-aac3-1b53a4c87330"))
+	(global_label "IR_STROBE" (shape passive) (at 539.75 156.21 270) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "b0c31a7c-b5e6-57d2-94cf-2e48aa5c75a1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 539.75 156.21 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 539.75 153.67) (xy 539.75 156.21)) (stroke (width 0) (type default)) (uuid "b9f1b49b-5cf4-54aa-946f-7763984591f6"))
+	(symbol
+		(lib_id "Device:R") (at 320.04 279.40 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "aa34a068-e135-5648-9a1f-89f37e8d7f6f")
+		(property "Reference" "R41" (at 320.04 276.40 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "10k EN_DBG pulldown" (at 320.04 282.40 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 320.04 279.40 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 320.04 279.40 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "e42670b7-2f20-5b24-8bab-ad65e9bf22cb"))
+		(pin "2" (uuid "4b3f2c9b-08f1-59e6-94e9-ed11ab3b45d8"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "R41") (unit 1))))
+	)
+	(global_label "EN_DBG" (shape passive) (at 320.04 273.05 90) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "46889740-536c-5429-9e10-bb88227cb36b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 320.04 273.05 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 320.04 275.59) (xy 320.04 273.05)) (stroke (width 0) (type default)) (uuid "2e00db83-9bdc-576a-b4ea-736cfdd469a7"))
+	(global_label "GND" (shape passive) (at 320.04 285.75 270) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "4a829e75-e56f-5340-96ce-d3167837f97f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 320.04 285.75 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 320.04 283.21) (xy 320.04 285.75)) (stroke (width 0) (type default)) (uuid "b423f4c2-87e2-5d37-b48d-309ccc6062af"))
+	(symbol
+		(lib_id "Device:C") (at 619.76 149.86 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "21af8b90-7f8e-5b84-8e4c-b04bc54da6b1")
+		(property "Reference" "C32" (at 619.76 146.86 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "100pF IR_STROBE RF" (at 619.76 152.86 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 619.76 149.86 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 619.76 149.86 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "eefb9fc6-4a02-5eaa-9084-4da52caa500c"))
+		(pin "2" (uuid "9cd0b26e-1935-5274-ab7b-dfea2a2b7639"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "C32") (unit 1))))
+	)
+	(global_label "IR_STROBE" (shape passive) (at 619.76 143.51 90) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "334228df-265f-563c-9796-80c18a6bacd5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 619.76 143.51 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 619.76 146.05) (xy 619.76 143.51)) (stroke (width 0) (type default)) (uuid "d0f23663-c6fd-5ce7-a472-67041ad4252e"))
+	(global_label "GND" (shape passive) (at 619.76 156.21 270) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "7146d6d1-55c0-5da1-8ada-9ff2973fb4d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 619.76 156.21 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 619.76 153.67) (xy 619.76 156.21)) (stroke (width 0) (type default)) (uuid "b209d737-e0a0-54b4-9d33-24bfd01aaa73"))
+	(symbol
+		(lib_id "MotraCAM:TP") (at 180.34 299.72 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "cfc42d63-44dc-547e-8784-ee375a8bc0d0")
+		(property "Reference" "TP20" (at 180.34 296.72 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "20V_IR" (at 180.34 302.72 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 180.34 299.72 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 180.34 299.72 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "85c3dad4-67e5-5b0e-b2b2-dd69ff0d1ce1"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "TP20") (unit 1))))
+	)
+	(global_label "20V_IR" (shape passive) (at 175.26 299.72 0) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "6955b060-8cd0-5458-a020-17d4db67b219")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 175.26 299.72 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 177.80 299.72) (xy 175.26 299.72)) (stroke (width 0) (type default)) (uuid "5adf96ac-d304-5339-b8ac-4715359dc0c4"))
+	(symbol
+		(lib_id "MotraCAM:TP") (at 250.19 299.72 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "42c10b6b-c5d4-5c7f-9374-de3309051755")
+		(property "Reference" "TP21" (at 250.19 296.72 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "IGND" (at 250.19 302.72 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 250.19 299.72 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 250.19 299.72 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "effeb1ee-ba8b-579a-aab9-28273daa56bb"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "TP21") (unit 1))))
+	)
+	(global_label "IGND" (shape passive) (at 245.11 299.72 0) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "8d5f9334-e24d-5f44-9a8e-50ae3d9b9228")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 245.11 299.72 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 247.65 299.72) (xy 245.11 299.72)) (stroke (width 0) (type default)) (uuid "dea3c01f-5113-544a-85d5-099331283a4a"))
+	(symbol
+		(lib_id "MotraCAM:TP") (at 320.04 359.41 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "cd5686fe-e768-5458-a6d3-81b8e73cab1b")
+		(property "Reference" "TP22" (at 320.04 356.41 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "IR_STROBE" (at 320.04 362.41 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 320.04 359.41 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 320.04 359.41 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "20378157-0e0e-5151-bc17-ea8d450fdaf3"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "TP22") (unit 1))))
+	)
+	(global_label "IR_STROBE" (shape passive) (at 314.96 359.41 0) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "4218c864-3a45-530b-83d8-c6510cb32ce1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 314.96 359.41 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 317.50 359.41) (xy 314.96 359.41)) (stroke (width 0) (type default)) (uuid "601ccf90-51d2-54e3-9c44-fc05d45e61fe"))
+	(symbol
+		(lib_id "MotraCAM:TP") (at 389.89 359.41 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "1dc08ab3-835b-5a28-88a9-95174ab533a4")
+		(property "Reference" "TP23" (at 389.89 356.41 0) (effects (font (size 1.0 1.0))))
+		(property "Value" "EN_DBG" (at 389.89 362.41 0) (effects (font (size 1.0 1.0))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 389.89 359.41 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(property "Datasheet" "" (at 389.89 359.41 0) (hide yes) (effects (font (size 1.0 1.0))))
+		(pin "1" (uuid "c29e13c6-60ed-5cba-a1c7-b53efd4bed24"))
+		(instances (project "MotraCAM-CARRIER-V1.1" (path "/df4f42d7-6ae5-5d4e-898a-7b00c87614e2/b8457a1d-c3b9-5fc7-a065-68441c004d0e" (reference "TP23") (unit 1))))
+	)
+	(global_label "EN_DBG" (shape passive) (at 384.81 359.41 0) (fields_autoplaced yes)
+		(effects (font (size 1.1 1.1)) (justify right)) (uuid "5a82d523-1148-585b-9a00-a95e882dcf3f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 384.81 359.41 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+	)
+	(wire (pts (xy 387.35 359.41) (xy 384.81 359.41)) (stroke (width 0) (type default)) (uuid "78c39e2a-90ce-512c-9745-41877f490cc0"))
+	(text "EN_DBG is a low-current debug/enable input to IR board; R41 keeps it low when STM32 GPIO is unconfigured. IR_STROBE must be 3.3V logic; sensor STROBE path (R40) requires level verification first." (at 30.00 430.00 0) (effects (font (size 1.3 1.3)) (justify left bottom)) (uuid "9df8e20e-2727-5f68-933a-57b87a623341"))
+  (embedded_fonts no)
+)

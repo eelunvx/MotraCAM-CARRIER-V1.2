@@ -1,0 +1,14 @@
+MotraCAM-CARRIER-V1.2 制板下单参数（嘉立创）
+================================================
+板材层数：4 层
+成品尺寸：90 × 80 mm
+叠层型号：JLC04161H-3313（1.6 mm；外层 1 oz / 内层 0.5 oz，不升铜厚）
+表面处理：LF-HASL（无铅喷锡）；如改沉金选 ENIG
+最小线宽/线距：0.15 mm
+过孔：0.60 / 0.30 mm（653 个），最小环宽 0.15 mm
+PTH：676 孔；NPTH：8 孔（4×3.20、2×3.25 安装孔，2×0.65）
+贴装面：仅 F.Cu 单面（142 封装，BOM 138 颗，TP1-35/H1-4 不贴）
+阻抗控制备注：USB 差分 90 Ω；RS-422 / CSI 差分 100 Ω；按 JLC04161H-3313 叠层核算
+丝印：F.Silkscreen 底部板名 MotraCAM-CARRIER-V1.2（单行 1.0 mm 高）
+文件：11 个 Gerber（F.Cu/GND/PWR/B.Cu/F_Paste/B_Paste/F_Silkscreen/B_Silkscreen/F_Mask/B_Mask/Edge_Cuts）+ job.gbrjob + PTH/NPTH.drl
+外部待确认：J5-L1 0.28 mm 间隙及插卡方向；CM0 CSI D1+D2 vs D0+D1；J1 FPC15 上/下接；J6 CTRL5 型号针序

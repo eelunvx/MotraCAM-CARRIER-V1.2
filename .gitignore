@@ -1,0 +1,16 @@
+# 中间备份、测试板、临时输出（体积大，不进仓库）
+audit/
+output/*
+!output/review_v12_routed/
+
+# 临时/生成文件
+*.kicad_prl
+*.kicad_pro-bak
+*~
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+scripts/_tmp_*.py
+scripts/_usb_*.png
+scripts/_bottom_*.png
